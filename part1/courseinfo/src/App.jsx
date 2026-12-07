@@ -1,5 +1,6 @@
 import Content from './Content'
 import Header from './Header'
+import Part from './Part'
 import Total from './Total'
 
 const App = () => {
@@ -25,13 +26,15 @@ const App = () => {
       exercise: exercises3
     }
   ];
-  
+
   const total = exercises1 + exercises2 + exercises3;
 
   return (
     <div>
       <Header course={course}/>
-      <Content content = {content} />
+      <Part part={content[0]}/>
+      <Part part={content[1]}/>
+      <Part part={content[2]}/>
       <Total total= {total}/>
     </div>
   )
